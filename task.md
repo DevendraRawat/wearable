@@ -1,0 +1,26 @@
+# Implementation Tasks for Google Health WXIL MVP
+
+- [x] Initialize project configuration
+  - [x] Create `package.json`
+  - [x] Create `.env.example` and `.env` files
+- [x] Implement backend server (`server.js`)
+  - [x] Set up Express app and session configuration
+  - [x] Implement Google Fit OAuth 2.0 flow
+  - [x] Create Google Fit API data client
+  - [x] Build WXIL Translation Engine with three pre-configured activities:
+    - [x] Activity 1: Clinical Procedure Training (stress & precision)
+    - [x] Activity 2: Logistics Ergo-safety Training (ergonomic safety)
+    - [x] Activity 3: Health Conscious Training (calories burned)
+  - [x] Build Consent Manager with granular scopes and GDPR erasure/voiding pipeline
+  - [x] Build Local eLRS for xAPI statement storage and retrieval
+- [x] Implement frontend dashboard
+  - [x] Create HTML structure (`index.html`) with interactive simulator, pipeline logs, analytics panels, and consent toggles
+  - [x] Create premium CSS stylesheet (`style.css`) using glassmorphism and modern dark mode styling
+  - [x] Create client-side Javascript (`app.js`) to handle live chart rendering (Chart.js), websocket/polling updates, simulator logic, and consent actions
+- [x] Add project documentation
+  - [x] Create detailed `README.md` with instructions for running simulator and setting up Google Cloud Console credentials
+- [ ] Verify implementation
+  - [ ] Test the Simulator across all three activities
+  - [ ] Verify valid xAPI statement output in the LRS log
+  - [ ] Verify consent-gated filtering (physiological, motion data)
+  - [ ] Verify GDPR erasure and voiding statement generation
