@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Added
+- `docs/images/dashboard.png` — real screenshot of the running dashboard captured after simulated workouts, replacing the broken placeholder image.
+
+### Changed
+- **README.md** — replaced broken placeholder image URL with a relative path to the committed screenshot.
+
+## [1.0.1] - 2026-12-08
+
+### Added
 - `.gitignore` — comprehensive Node.js gitignore covering dependencies, env files, OS files, editor artifacts, and build outputs.
 - `LICENSE` — MIT license in Devendra Rawat's name (2026).
 - `CHANGELOG.md` — this file.

@@ -4,8 +4,7 @@ An Express.js middleware that bridges **Google Fit** wearable/health data with t
 
 > **Portfolio project** — demonstrates API integration, data-pipeline design, privacy engineering, and full-stack dashboard development.
 
-<!-- Replace with an actual screenshot or GIF of the running dashboard -->
-![Dashboard Screenshot](https://via.placeholder.com/960x540.png?text=WXIL+Dashboard+Screenshot)
+![WXIL Dashboard — simulator data flowing through the translation pipeline into the eLRS](docs/images/dashboard.png)
 
 ---
 
