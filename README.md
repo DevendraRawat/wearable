@@ -260,4 +260,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 **Devendra Rawat**
 
-Built as a portfolio demonstration of API integration, data-pipeline architecture, privacy engineering, and full-stack development.
+API integration, data-pipeline architecture, privacy engineering, and full-stack development.
